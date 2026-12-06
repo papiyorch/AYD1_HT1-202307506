@@ -4,14 +4,14 @@ const PORT = process.env.PORT || 3000;
 
 const perfil = {
     nombre: "Jorge Ivan Samayoa Sian",
-    cancionFavorita: "Carencias de Cordura"
+    albumFavorito: "La Vida era más Corta"
 };
 
 app.get('/', (req, res) => {
     res.json({
-        version: 'v1.0.0',
+        version: 'v1.0.1',
         nombre: perfil.nombre,
-        cancion_favorita: perfil.cancionFavorita
+        album_favorito: perfil.albumFavorito
     });
 });
 
